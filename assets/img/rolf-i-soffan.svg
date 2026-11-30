@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Rolf i soffan</title>
+  <desc id="desc">En äldre man sitter bekvämt i en fåtölj med en skål snacks och en fjärrkontroll.</desc>
+  <rect width="1200" height="700" fill="#eef6f4"/>
+  <circle cx="1020" cy="120" r="160" fill="#d9ece8"/>
+  <rect x="0" y="540" width="1200" height="160" fill="#d6e5e1"/>
+  <rect x="120" y="190" width="420" height="350" rx="38" fill="#8bbab1"/>
+  <rect x="155" y="230" width="350" height="285" rx="28" fill="#6ba39b"/>
+  <rect x="610" y="270" width="370" height="270" rx="46" fill="#e1a66f"/>
+  <rect x="655" y="215" width="280" height="155" rx="70" fill="#f1c39a"/>
+  <circle cx="795" cy="255" r="104" fill="#f2c7a0"/>
+  <path d="M700 240c10-92 173-118 203-4-42-29-85-39-135-8-27 17-49 14-68 12z" fill="#8a654f"/>
+  <circle cx="755" cy="266" r="9" fill="#324b4a"/>
+  <circle cx="842" cy="266" r="9" fill="#324b4a"/>
+  <path d="M770 315c27 18 53 18 78 0" fill="none" stroke="#9e5d52" stroke-width="8" stroke-linecap="round"/>
+  <path d="M690 365c-45 38-79 84-82 155h188l-17-151z" fill="#496d78"/>
+  <path d="M864 365c55 25 86 82 96 155H812l17-151z" fill="#496d78"/>
+  <path d="M650 410c-58 15-91 59-103 119" fill="none" stroke="#f2c7a0" stroke-width="30" stroke-linecap="round"/>
+  <path d="M920 410c62 15 89 53 110 112" fill="none" stroke="#f2c7a0" stroke-width="30" stroke-linecap="round"/>
+  <rect x="1010" y="480" width="86" height="28" rx="12" transform="rotate(18 1010 480)" fill="#394f55"/>
+  <ellipse cx="106" cy="555" rx="92" ry="22" fill="#b9d1cc"/>
+  <path d="M54 542h104l-12-48H66z" fill="#e8a65d"/>
+  <path d="M70 494c22-28 55-28 78 0" fill="#f4c578"/>
+  <path d="M1010 175c50-28 93-15 119 23" fill="none" stroke="#8bbab1" stroke-width="14" stroke-linecap="round"/>
+  <text x="92" y="112" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#28585a">Rolf</text>
+  <text x="94" y="155" font-family="Arial, sans-serif" font-size="24" fill="#28585a">"Vi tar det nästa vecka."</text>
+</svg>
